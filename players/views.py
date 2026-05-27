@@ -1,3 +1,4 @@
+from django.shortcuts import render  # <- Убедитесь, что эта строка есть
 from rest_framework import viewsets
 from django_filters.rest_framework import DjangoFilterBackend
 from rest_framework.filters import SearchFilter, OrderingFilter
@@ -18,3 +19,6 @@ class TeamViewSet(viewsets.ModelViewSet):
     serializer_class = TeamSerializer
     filter_backends = [SearchFilter]
     search_fields = ['name', 'city']
+
+def index(request):
+    return render(request, 'players/index.html')

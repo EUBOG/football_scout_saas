@@ -13,5 +13,4 @@ class PlayerSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Player
-        fields = ['id', 'name', 'age', 'position', 'team', 'team_name',
-                  'goals', 'assists', 'matches', 'rating']
+        fields = ['id', 'name', 'age', 'position', 'team', 'team_name', 'goals', 'assists', 'matches', 'rating']
