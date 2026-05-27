@@ -1,0 +1,9 @@
+echo ".venv/
+__pycache__/
+*.pyc
+db.sqlite3
+/static/
+/media/
+.env
+*.log
+.DS_Store" > .gitignore
